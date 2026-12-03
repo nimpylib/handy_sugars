@@ -1,5 +1,8 @@
-import ./handy_sugars/trans_imp
-export trans_imp
+## It's very recommended to only import the ones submodules you're to use,
+##
+## like `import pkg/handy_sugars/trans_imp`
 
-#impExp handy_sugars
+import ./handy_sugars/trans_imp_all
+export trans_imp_all
+impExpInAbsDirDepth1 currentSourcePath()/../"handy_sugars", ["trans_imp_all"]
 

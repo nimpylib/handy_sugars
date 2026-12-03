@@ -25,6 +25,6 @@ macro impExp*(pre, names) =
 macro impExpCwd*(pre, names) =
   ## like `impExp`_ but prefix `pre` with `./`
   ##
-  ## `impExpCwd module, xxx` -> `import ./module/xxx; export xxx
+  ## `impExpCwd module, xxx` -> `import ./module/xxx; export xxx`
   getAst impExp(dotSlash(pre), names)
 
